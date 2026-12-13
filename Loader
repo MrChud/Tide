@@ -2,7 +2,7 @@
 local UnsupportedMessage = "[Tide]: This game is not supported yet. go fuck yourself"
 
 local SupportedGames = {
-    [1234567890] = "https://raw.githubusercontent.com/yourname/repo/main/game1.lua", 
+    [155615604] = "https://raw.githubusercontent.com/MrChud/Tide/refs/heads/main/Prison%20life", 
 
 }
 
